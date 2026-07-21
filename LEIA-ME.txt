@@ -1,0 +1,15 @@
+PROPOSTA 48 — SITE ESTÁTICO
+
+Conteúdo:
+- index.html
+- styles.css
+- assets/: imagens do portfólio e favicon
+- downloads/: PDFs do portfólio
+
+Teste local:
+1. Abra index.html no navegador.
+2. Teste os links dos três PDFs.
+3. Não altere textos, cores ou arquivos antes da validação.
+
+Publicação:
+A próxima instrução definirá a hospedagem e o apontamento do domínio proposta48.com.br.
